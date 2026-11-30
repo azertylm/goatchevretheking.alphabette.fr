@@ -2,9 +2,9 @@
   "name": "Goat Chèvre The King",
   "short_name": "Goat",
   "description": "Élisez votre GOAT : pyramide des légendes du sport, duels, quiz et partage.",
-  "id": "/",
-  "start_url": "/",
-  "scope": "/",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#0c1712",
@@ -13,13 +13,13 @@
   "categories": ["games", "sports", "entertainment"],
   "icons": [
     {
-      "src": "/icon.svg",
+      "src": "./icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "/icon-maskable.svg",
+      "src": "./icon-maskable.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "maskable"
