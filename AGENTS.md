@@ -30,8 +30,8 @@ bun run build   # build de production
 ## Liens de l'écosystème
 
 - Vitrine : <https://alphabette.fr>
-- Le hub est la source de vérité des tarifs (`/api/config.json`) : 15 €/app/an,
-  40 €/écosystème/an, 7 jours d'essai.
+- Le hub est la source de vérité des tarifs (`/api/config.json`) : 15 €/app/an
+  (tarif unique, aucun bouquet), 7 jours d'essai.
 
 ## Règle nº 8 — Synchro GitHub systématique
 
